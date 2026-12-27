@@ -1,0 +1,202 @@
+{
+  "config": {
+    "EXPERIMENT_ID": "ASV_UNet_Rebuttal_v2_Paper20268437",
+    "SEED": 42,
+    "IMG_SIZE": 256,
+    "INTENDED_SPLIT": {
+      "train": 0.7,
+      "val": 0.15,
+      "test": 0.15
+    },
+    "IMG_DIR": "/content/drive/MyDrive/papsmear_2026/images",
+    "MASK_DIR": "/content/drive/MyDrive/papsmear_2026/masks",
+    "INST_MASK_DIR": "/content/drive/MyDrive/papsmear_2026/inst_masks",
+    "DEBRIS_MASK_DIR": "/content/drive/MyDrive/papsmear_2026/debris_masks",
+    "STRATA_CSV": "/content/drive/MyDrive/papsmear_2026/metadata.csv",
+    "EXTERNAL_PREDS_DIR": "/content/drive/MyDrive/papsmear_2026/external_preds",
+    "OUTPUT_DIR": "/content/drive/MyDrive/papsmear_2026/reproduction_bundle_v2",
+    "FORCE_RETRAIN": false,
+    "RETRAIN_MODELS": [],
+    "BACKUP_OLD_BEFORE_RETRAIN": true,
+    "SAVE_PRED_MASKS": true,
+    "SYNTH_GT_USE_LOCAL_MAX": false,
+    "SYNTH_GT_MIN_DISTANCE": 8,
+    "ACIP_CLAHE_CLIP": 2.0,
+    "ACIP_CLAHE_GRID": [
+      8,
+      8
+    ],
+    "ACIP_USE_GAUSSIAN_NORM": false,
+    "ACIP_GAUSSIAN_KSIZE": 51,
+    "ACIP_GAUSSIAN_SIGMA": 15.0,
+    "EPOCHS": 50,
+    "BATCH_SIZE": 4,
+    "LR": 0.001,
+    "WEIGHT_DECAY": 0.0,
+    "NUM_WORKERS": 0,
+    "LOSS_BCE_WEIGHT": 0.5,
+    "LOSS_DICE_WEIGHT": 0.5,
+    "LOG_EVERY_EPOCHS": 5,
+    "CGAM_TARGET_MODE": "edge_halo",
+    "CGAM_CLASS_WEIGHTS": [
+      1.0,
+      1.0,
+      5.0
+    ],
+    "CGAM_MIN_COMP_AREA_STAGE": 15,
+    "TUNE_ON_VAL": true,
+    "FUSION_DEFAULTS": {
+      "t_res_hi": 0.49,
+      "t_res_lo": 0.38,
+      "t_cell_edge": 0.35,
+      "t_art_edge": 0.1,
+      "t_raw_hi": 0.49,
+      "t_cell_raw": 0.4,
+      "t_art_gate": 0.7,
+      "t_cell_gate": 0.2,
+      "min_comp_area": 5
+    },
+    "VAL_TUNE_GRID": {
+      "tau_seed": [
+        0.18,
+        0.22,
+        0.3,
+        0.38
+      ],
+      "geodesic_alpha": [
+        0.5,
+        1.0,
+        2.0
+      ],
+      "min_seed_area": [
+        2,
+        5
+      ]
+    },
+    "GEODESIC_EPS": 0.001,
+    "SEED_FALLBACK_SINGLE": true,
+    "BOUNDARY_BAND_RADIUS_PX": 2,
+    "BOUNDARY_INCLUDE_INTERFACES": true,
+    "INST_IOU_THRESH": 0.5,
+    "BOOTSTRAP_N": 10000,
+    "BOOTSTRAP_ALPHA": 0.05,
+    "RUN_CELLPOSE": true,
+    "CELLPOSE_VAL_GRID": {
+      "diameter": [
+        null,
+        30.0,
+        50.0,
+        75.0
+      ],
+      "flow_threshold": [
+        0.2,
+        0.4
+      ],
+      "cellprob_threshold": [
+        -1.0,
+        0.0
+      ]
+    },
+    "CELLPOSE3_TRY_RESTORE": true
+  },
+  "runtime_sec": 337.98,
+  "peak_cuda_vram_mb": 445.38,
+  "environment": {
+    "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "torch": "2.14.1+cu130",
+    "cuda_available": true,
+    "cuda_version": "13.0",
+    "device": "cuda",
+    "numpy": "2.5.5",
+    "scipy": "1.16.3",
+    "pandas": "2.2.3",
+    "opencv": "5.1.0.95",
+    "scikit_image": "0.25.2",
+    "cellpose": "3.1.1.1"
+  },
+  "dataset": {
+    "n_total": 413,
+    "has_real_inst": false,
+    "has_debris": false,
+    "split_unit": "image",
+    "actual_split_counts_pct": {
+      "train": [
+        289,
+        69.98
+      ],
+      "val": [
+        61,
+        14.77
+      ],
+      "test": [
+        63,
+        15.25
+      ]
+    }
+  },
+  "model_param_counts": {
+    "unet_raw": 7702977,
+    "unet_acip": 7702977,
+    "resunet_raw": 8047233,
+    "resunet_acip": 8047233,
+    "dduseg_raw": 233217,
+    "cgam": 7723766,
+    "ASV_UNet_total_3branch": 23473976
+  },
+  "checkpoints": {
+    "unet_raw": {
+      "status": "loaded",
+      "best_epoch": null,
+      "best_val_loss": null,
+      "bytes": 30869659,
+      "sha256": "979dc0862f92684b0aeafca8e251a16246993f871a49c2c617828f33327ff809"
+    },
+    "unet_acip": {
+      "status": "loaded",
+      "best_epoch": null,
+      "best_val_loss": null,
+      "bytes": 30869771,
+      "sha256": "c6f19fe82eb390bd48f00c81d4d205256d44f0da9c5d1a75aa0ad02a80cbbe65"
+    },
+    "resunet_raw": {
+      "status": "loaded",
+      "best_epoch": null,
+      "best_val_loss": null,
+      "bytes": 32268003,
+      "sha256": "a8bfaa759907376440414b12323a489ee721415fa4c4203c78ee9f7ecc8c78a0"
+    },
+    "resunet_acip": {
+      "status": "loaded",
+      "best_epoch": null,
+      "best_val_loss": null,
+      "bytes": 32268143,
+      "sha256": "df0d932e7e26a057b3dc0224c6e80fc9a015408c26b053224320071e47ef241f"
+    },
+    "dduseg_raw": {
+      "status": "loaded",
+      "best_epoch": null,
+      "best_val_loss": null,
+      "bytes": 977603,
+      "sha256": "e4c2f45d507a116ac1fd0d5e67da6e9ddb0d0e1ef7fd1e7995d54460e90a2a27"
+    },
+    "cgam": {
+      "status": "loaded",
+      "best_epoch": null,
+      "best_val_loss": null,
+      "bytes": 30950554,
+      "sha256": "8f8a9e8a698c435ca8d568700d100a38e823b59822c7c46cf32ec6daa4b59b97"
+    }
+  },
+  "tuned_spivg_params": {
+    "tau_seed": 0.3,
+    "geodesic_alpha": 2.0,
+    "min_seed_area": 5
+  },
+  "cellpose_variant": "cellpose3_denoise_cyto3",
+  "tuned_cellpose_params": {
+    "diameter": 75.0,
+    "flow_threshold": 0.2,
+    "cellprob_threshold": 0.0
+  }
+}
