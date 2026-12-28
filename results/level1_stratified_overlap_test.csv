@@ -1,0 +1,15 @@
+Stratum,N_img,Method,Dice_macro,AJI_macro,AJI_std,InstF1_macro,InstFDR_macro_pct,TP,FP,FN
+Isolated-Only,29,UNet_Raw,0.9759,0.9459,0.0487,0.9517,6.96,86,12,1
+Isolated-Only,29,ResUNet_Raw,0.9768,0.9474,0.0494,0.9748,3.79,86,5,1
+Isolated-Only,29,CGAM_Stage2_Only,0.9685,0.9321,0.0517,0.9836,2.24,86,3,1
+Isolated-Only,29,A12_CC,0.9763,0.9465,0.0482,0.9479,8.09,86,11,1
+Isolated-Only,29,A13_OrdWS,0.9763,0.9372,0.0738,0.945,8.43,86,12,1
+Isolated-Only,29,A14_SPI_VG,0.9763,0.9219,0.1085,0.9382,9.98,87,14,0
+Isolated-Only,29,Cellpose_cellpose3_denoise_cyto3,0.9492,0.6366,0.2449,0.7156,35.88,75,53,12
+Touching/Overlapping,34,UNet_Raw,0.9781,0.6289,0.1842,0.5917,14.19,100,16,134
+Touching/Overlapping,34,ResUNet_Raw,0.9794,0.6383,0.1873,0.6058,13.81,102,16,132
+Touching/Overlapping,34,CGAM_Stage2_Only,0.973,0.7006,0.1887,0.6898,5.15,118,5,116
+Touching/Overlapping,34,A12_CC,0.9789,0.6387,0.1912,0.5932,17.3,103,24,131
+Touching/Overlapping,34,A13_OrdWS,0.9789,0.8454,0.1873,0.7601,10.07,142,24,92
+Touching/Overlapping,34,A14_SPI_VG,0.9789,0.8954,0.1177,0.7972,12.68,153,29,81
+Touching/Overlapping,34,Cellpose_cellpose3_denoise_cyto3,0.912,0.4899,0.2389,0.5632,45.78,125,136,109

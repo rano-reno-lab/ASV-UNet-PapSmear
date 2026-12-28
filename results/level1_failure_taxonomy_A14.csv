@@ -1,0 +1,9 @@
+Error_Type,Category,Count,Share_pct
+FN,Under-segmentation / Cluster Merge,17,21.0
+FN,Low-IoU Boundary Misalignment (0.10<=IoU<0.50),3,3.7
+FN,Border-Truncated Small Cell,1,1.2
+FN,Missed Faint / Unsegmented Foreground,60,74.1
+FP,Over-segmentation / Split Inside GT,15,34.9
+FP,Low-IoU Boundary Misalignment (0.10<=IoU<0.50),0,0.0
+FP,Border-Truncated Spurious Fragment,13,30.2
+FP,Residual Background / Debris FP,15,34.9
